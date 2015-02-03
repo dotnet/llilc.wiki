@@ -38,7 +38,22 @@ LLVM-MSILC is an Open-Source project that compiles MSIL code to native binary.
 > So it should not show up in the Wiki
 > right?
 
----
 
-This is just text
+***
+
+
+* Click this link: [git for Windows](http://git-scm.com/download/win) 
+* A "User Account Control" window may pop up, asking if you want
+  to install the program.  Click *Yes*
+* From *Git Setup Wizard* : Welcome to the Git Setup Wizard : click *Next>* 
+* From *Git Setup Wizard* : Information : review the GNU General Public License 
+  and click *Next>*
+* From *Git Setup Wizard* : Select Destination Location : click *Next>*
+* From *Git Setup Wizard* : Select Components : click *Next>*
+* From *Git Setup Wizard* : Select Start Menu Folder : click *Next>* 
+* From *Git Setup Wizard* : Adjusting your PATH environment : choose 
+  "Use Git from the Windows Command Prompt" and click *Next>*
+* From *Git Setup Wizard* : Configuring the line ending conversions : 
+  click *Next>*
+* Click *Finish*
 
