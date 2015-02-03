@@ -34,11 +34,9 @@ LLVM-MSILC is an Open-Source project that compiles MSIL code to native binary.
 
 ## This is a level 2 header
 
-foo <font color='red'>bar</font> foo
+[ThisIsAnEmptyLink]()
 
 
-
-***
 
 
 * Click this link: [git for Windows](http://git-scm.com/download/win) 
