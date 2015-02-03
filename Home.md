@@ -1,14 +1,16 @@
 # LLVM-MSILC
 
+## Background
+
 LLVM-MSILC is an Open-Source project that compiles MSIL code to native binary.
 
-Terminology:
+## Terminology:
 
 * **MSIL** stands for "Microsoft Intermediate Language", the low-level language, found inside .NET assemblies, written to target a stack-base Virtual Machine.  MSIL is analogous to Java Bytecode.
 
 * **CLR** stands for the "Common Language Runtime" and is the name of the runtime engine that executes .NET MSIL code.  The CLR is analogous to the JVM, or Java Virtual Machine.
 
-# Developer Guide
+## Developer Guide
 
 ### Table Of Contents - Windows
 
