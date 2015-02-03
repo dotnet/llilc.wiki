@@ -36,7 +36,7 @@ LLVM-MSILC is an Open-Source project that compiles MSIL code to native binary.
 
 [ThisIsAnEmptyLink]()
 
-[ThisWillTakeMeToMonday](Monday)
+[ThisWillTakeMeToMonday](wiki#Monday)
 
 
 * Click this link: [git for Windows](http://git-scm.com/download/win) 
