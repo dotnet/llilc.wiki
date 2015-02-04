@@ -1,26 +1,13 @@
 # Welcome to the Wiki for LLVM-MSILC
 
+* [[Background|Background]]
 * [[Developer Guide for Windows|DeveloperGuideForWindows]]
-* 
-* Developer Guide - Linux
+* [[Developer Guide for Linux|DeveloperGuideForLinux]]
 
-## Table Of Contents - Windows
+* Developer Guide - Linux
 
 * Background
 * Terminology
-* Setting up an account on GitHub
-* Install CMake
-* Powershell 
-* Python (version? - 3.4.1? 32 or 64 bit?)
-* Install Git on Windows
-* Installing Visual Studio on your dev box (binary)
-* Installing LLVM on your dev box (binary)
-* Installing OpenCLR on your dev box (binary)
-* Installing LLVM-MSILC on your dev box (source)
-* Building LLVM-MSILC
-* Testing LLVM-MSILC
-* Contributing to LLVM-MSILC
-* Coding Standard
 
 ## Background
 
