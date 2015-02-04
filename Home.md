@@ -1,4 +1,7 @@
-# LLVM-MSILC : Developer Guide
+# Welcome to the Wiki for LLVM-MSILC
+
+* Developer Guide - Windows
+* Developer Guide - Linux
 
 ## Table Of Contents - Windows
 
