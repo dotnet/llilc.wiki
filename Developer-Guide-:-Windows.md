@@ -1,6 +1,6 @@
 Follow the steps below if you want to develop for LLVM-MSILC using a Windows PC
 
-* (Setting up an account on GitHub)
+* [Setting up an account on GitHub](https://github.com/dotnet/llvm-msilc/Account on GitHub)
 * (Install CMake)
 •Powershell 
 •Python (version? - 3.4.1? 32 or 64 bit?)
