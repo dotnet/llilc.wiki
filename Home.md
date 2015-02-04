@@ -7,11 +7,11 @@
 
 This should make a table
 
-Name | Age  
------|-----  
-Jack | 12  
-Jim  | 13  
-Joe  | 14  
+| Name (left) | Age (right) |
+|:------------|------------:|  
+| Jack | 12  
+| Jim  | 13  
+| Joe  | 14  
 
 <p>Embedded <b>HTML</b> looks thus</p>
 
