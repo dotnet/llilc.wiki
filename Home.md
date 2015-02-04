@@ -13,7 +13,7 @@ Jack | 12
 Jim  | 13  
 Joe  | 14  
 
-    <p>Embedded <b>HTML</b> looks thus</p>
+<p>Embedded <b>HTML</b> looks thus</p>
 
 ## Background
 
