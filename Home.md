@@ -1,6 +1,6 @@
 # Welcome to the Wiki for LLVM-MSILC
 
-* [[Developer Guide : Windows|Developer\ Guide\ \:\ Windows]]
+* [[Developer Guide for Windows|DeveloperGuideForWindows]]
 * 
 * Developer Guide - Linux
 
