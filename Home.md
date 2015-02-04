@@ -4,9 +4,8 @@
 * [[Developer Guide for Windows|DeveloperGuideForWindows]]
 * [[Developer Guide for Linux|DeveloperGuideForLinux]]
 
-* Developer Guide - Linux
 
-* Background
+
 * Terminology
 
 ## Background
