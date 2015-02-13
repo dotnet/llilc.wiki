@@ -1,4 +1,3 @@
-## Coding Guidelines
 ### General Coding Guidelines
 The LLVM-MSILC project is a structured as a subproject of LLVM so we are using the same coding conventions as LLVM. The LLVM coding conventions are [here](http://llvm.org/docs/CodingStandards.html).
 ### Commenting Guidelines
