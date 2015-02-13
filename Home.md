@@ -3,5 +3,6 @@
 * [[Background|Background]]
 * [[Developer Guide for Windows|Developer Guide For Windows]]
 * [[Developer Guide for Linux|DeveloperGuideForLinux]]
+* [[LLVM MSILC Coding Conventions and Commenting Style]]
 
 
