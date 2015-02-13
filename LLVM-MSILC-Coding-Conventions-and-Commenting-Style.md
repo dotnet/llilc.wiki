@@ -20,6 +20,8 @@ We can summarize these as follows:
 
 * To describe function return value, start a new paragraph with the \returns command
 
+* For public classes and class members, put the Doxygen comments in the header file. For private classes or members put the comments in the implementation file.
+
 In addition to these recommendations from the LLVM coding standards I have the following recommendations:
 
 * Doxygen supports Markdown, so use it in your comments when it can do what you want. See <http://www.stack.nl/~dimitri/doxygen/manual/markdown.html>
