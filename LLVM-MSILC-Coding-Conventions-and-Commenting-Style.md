@@ -1,5 +1,7 @@
+## MSILC Coding Guidelines
+### General Coding Guidelines
 The LLVM-MSILC project is a structured as a subproject of LLVM so we are using the same coding conventions as LLVM. The LLVM coding conventions are at <http://llvm.org/docs/CodingStandards.html>.
-
+### Commenting Guidelines
 In particular <http://llvm.org/docs/CodingStandards.html#commenting> has guidelines for commenting code and using Doxygen markup. For a complete description of Doxygen markup see <>.
 
 We can summarize these as follows:
@@ -31,3 +33,25 @@ In addition to these recommendations from the LLVM coding standards I have the f
     [\post](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdpost), 
     and [\invariant](http://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdinvariant) 
     [special commands](http://www.stack.nl/~dimitri/doxygen/manual/commands.html) to specify method preconditions and postconditions and class invariants.
+
+### Use of LLVM I/O APIs
+
+Rather than using the printf family of output functions the MSILC team
+uses the LLVML I/O APIs. This is a simplified form of C++ output.
+
+- The base type is raw_ostream.
+- Derived classes are:
+  - raw_fd_ostream, for output to a file descriptor. Two of these are
+    made and accessed as follows:
+    - outs() is connected to stdout
+    - errs() is connected to stderr.
+    - dbgs() is a debug stream that is connected to stderr but which
+      may optionally have circular buffering but by default it is
+      an unbuffered connection to errs().
+  - raw_string_ostream connects to a std::string given in its
+    - constructor. Any output to that stream is appended to the
+    end of the string.
+- As with C++ the "<<" operator has overloads for outputting all the
+  common data types.
+- In addition the form "<< format(formatstring, args)" may be
+  used to get the usual printf-stype formatting to a stream.
