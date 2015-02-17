@@ -4,6 +4,6 @@
 * [[Developer Guide for Windows|Developer Guide For Windows]]
 * [[Developer Guide for Linux|DeveloperGuideForLinux]]
 * [[LLVM MSILC Coding Conventions and Commenting Style]]
-* [[GC Support in LLVM MSILC]]
+* [GC Support in LLVM-MSILC](../blob/master/Documentation/msilc-gc.md)
 
 
