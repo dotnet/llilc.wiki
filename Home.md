@@ -1,4 +1,4 @@
-# Welcome to the Wiki for LLVM-MSILC
+# Welcome to the Wiki for LLILC
 
 * [[Background|Background]]
 * [[Developer Guide for Windows|Developer Guide For Windows]]
