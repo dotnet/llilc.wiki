@@ -6,4 +6,5 @@
 * [[LLILC Architecture|LLILC Architecture]]
 * [GC Support in LLILC](../blob/master/Documentation/llilc-gc.md)
 * [EH Support in LLILC](../blob/master/Documentation/llilc-jit-eh.md)
+* [[Contributing|Contributing]]
 
