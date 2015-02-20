@@ -4,7 +4,7 @@ The project will provide both a JIT ("Just-In-Time") compiler and an AOT ("Ahead
 
 The JIT, of course, must execute on the platform the code is running on.  The AOT, by contrast, can run on any of several platforms (the "host" platform), generating binary code that will executes on what is called the "target" platform.
 
-Initial hosts are Windows, Linux and MAC.  Inital targets are Linux and MAC.
+Initial hosts are Windows, Linux and Mac OS X; initial targets are Linux and Mac OS X.
 
 For more background on the .NET Architecture, see http://www.ecma-international.org/publications/standards/Ecma-335.htm
 
