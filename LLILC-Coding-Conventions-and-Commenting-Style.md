@@ -36,7 +36,7 @@ In addition to these recommendations from the LLVM coding standards I have the f
 
 ### Use of LLVM I/O APIs
 
-Rather than using the printf family of output functions the MSILC team
+Rather than using the printf family of output functions the LLILC team
 uses the LLVML I/O APIs. This is a simplified form of C++ output.
 
 - The base type is raw_ostream.
