@@ -1,5 +1,6 @@
 To use a Windows PC to understand or extend LLILC, follow the steps below.
-Note that all commands are typed from a Windows Command Prompt.
+
+Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may be replaced in all commands below with the directory of your choice.
 
 * Install Git
   * Follow the instructions at [git-scm downloads](http://git-scm.com/downloads).
