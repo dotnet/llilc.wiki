@@ -1,63 +1,67 @@
 To use a Windows PC to understand or extend LLILC, follow the steps below.
-Note that all commands are typed from a Windows Command prompt.
-
+Note that all commands are typed from a Windows Command Prompt.
 
 * Install Git
   * Follow the instructions at [git-scm downloads](http://git-scm.com/downloads).
-    Accept all its defaults
-
-
+    All of the installer's defaults are acceptable.
 
 * Clone Modified LLVM to your PC
-  * CD to where you want to place your clone.  Eg: cd \dotnet
-  * Type: git clone https://github.com/microsoft/llvm -b MS
-  * This will create a directory tree, called llvm.  Eg: \dotnet\llvm\
+  * Change directories to where you want to place your clone and run `git` to clone the Microsoft fork of LLVM:
+        ```
+        > cd c:\dotnet
+        > git clone -b MS https://github.com/microsoft/llvm
+        ```
 
+  * This will create a directory tree under `llvm` the contains the cloned sources.
 
+* Clone LLILC to your PC
+  * Because LLILC is structured as an LLVM tool, it is canonically cloned into the `tools` subdirectory of the LLVM tree created above:
 
-* Clone LLILC to your PC.  Note that it is cloned
-    into the tools sub-directory of the LLVM tree.
-  * CD to your llvm/tools directory.  Eg: cd \dotnet\llvm\tools
-  * Type: git clone https://github.com/dotnet/llilc
-  * This will create a directory tree, called llilc.  
-    Eg: \dotnet\llvm\tools\llilc\
+        ```
+        > cd c:\dotnet\llvm\tools
+        > git clone https://github.com/dotnet/llilc
+        ```
 
-
+  * This will create a directory tree under `llilc` the contains the cloned sources.
 
 * Install Python
   * Follow the instructions at [Python Downloads](https://www.python.org/downloads/)
-  * Choose Python 3.4.2 for Windows
-
-
+  * Choose Python 2.7.9 for Windows
 
 * Install CMake
   * Follow the instructions at [CMake Install](http://www.cmake.org/install/)
-  * Select its defaults, except on the options page, select "Add CMake to
-    the system PATH for all users"
-
-
+  * Make sure to select "Add CMake to the system PATH for all users" when running the installer (all other defaults are acceptable).
 
 * Install Visual Studio 2013
-  * Follow the instructions at [Visual Studio](http://www.visualstudio.com/en-us/products/visual-studio-community-vs) to install the free Community edition of Visual Studio 2013)
-
-
+  * Follow the instructions at [Visual Studio](http://www.visualstudio.com/en-us/products/visual-studio-community-vs) to install the free Community edition of Visual Studio 2013.
 
 * Create a Visual Studio Solution for LLVM + LLILC
-  * Create a directory to hold the LLVM build output.  
-    Eg: cd \dotnet & mkdir llvm-build & cd llvm-build
-  * Type: cmake -G "Visual Studio 12 2013 Win64" ..\llvm
-  * The key file this produces is: \dotnet\llvm-build\LLVM.sln
+  * Create a directory to hold the LLVM build output:
 
+        ```
+        > cd c:\dotnet
+        > mkdir llvm-build
+        ```
 
+  * Run cmake from within the newly-created `llvm-build` directory with the Visual Studio backend to generate the LLVM solution:
 
-* Build LLVM + LLILC from Command Line
-  * CD to your LLVM build directory.  
-    Eg: cd \dotnet\llvm-build
-  * Set up environment variables for compiler and linker:  
-    "\Program Files (x86)\Microsoft Visual Studio 12.0\vc\vcvarsall.bat" x64
-  * Start the build:  
-    msbuild LLVM.sln /FileLogger /p:Configuration=Debug /p:Platform=x64
-      /t:ALL_BUILD
-  * If you have a multi-core machine, request a faster, parallel build by
-    adding, for example, /m:4
+        ```
+        > cd llvm-build
+        > cmake -G "Visual Studio 12 2013 Win64" ..\llvm
+        ```
 
+  * This will generate `LLVM.sln` inside the `llvm-build` directory.
+
+* Build LLVM + LLILC from the command line
+  * Change directories to the LLVM build directory and set up environment variables for the Visual Studio toolchain:
+
+        ```
+        > cd c:\dotnet\llvm-build
+        > "%VS120COMNTOOLS%\..\..\VC\vcvarsall.bat" x64
+        ```
+
+  * Start the build. Note that If you have a multi-core machine, you may request a faster, parallel build by adding the `/m` flag to the command line, optionally specifying the degree of parallelism (e.g. `/m:4`).
+
+        ```
+        > msbuild LLVM.sln /p:Configuration=Debug /p:Platform=x64 /t:ALL_BUILD
+        ```
