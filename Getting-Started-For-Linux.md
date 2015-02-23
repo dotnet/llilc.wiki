@@ -4,5 +4,43 @@ Support for LLILC on Linux is still in its early stages. While the instructions 
 
 # Prerequisites
 
-The prerequisites for building LLILC on Linux are mostly the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake, with some removals and additions (most notably a clone of [CoreCLR](https://github.com/dotnet/coreclr).
+The prerequisites for building LLILC on Linux are the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake.
 
+* [GCC](http://gcc.gnu.org) >= 4.7.0 or [Clang](http://clang.llvm.org/) >= 3.5.0
+* [Python](http://python.org) >= 2.7
+* [CMake](http://cmake.org) >= 2.8.8
+
+In addition, LLILC requires very recent builds of the [Microsoft fork of LLVM](https://github.com/microsoft/llvm) and [CoreCLR](https://github.com/dotnet/coreclr). Instructions for fetching and building both can be found below.
+
+# Getting and building the code
+
+1. Clone and build CoreCLR:
+
+    ```$ git clone https://github.com/dotnet/coreclr
+    $ cd coreclr
+    $ ./build.sh
+    $ cd ..```
+
+After it completes, the build will indicate where the CoreCLR binaries are available. Make a note of this location (typically binaries/Product/amd64/debug).
+
+2. Clone the Microsoft fork of LLVM:
+
+    ```$ git clone -b MS https://github.com/microsoft/llvm```
+
+3. Clone LLILC:
+
+    ```$ cd llvm/tools
+    $ git clone https://github.com/dotnet/llilc
+    $ cd ..```
+
+4. Configure LLVM and LLILC:
+
+    ```$ mkdir build
+    $ cd build
+    $ cmake -DWITH_CORECLR=../../coreclr/path/to/CoreCLR/binaries ..```
+
+5. Build LLVM and LLILC:
+
+    ```$ make```
+
+If all goes well, the build will complete without errors.
