@@ -4,11 +4,12 @@ Support for LLILC on Linux is still in its early stages. While the instructions 
 
 # Prerequisites
 
-The prerequisites for building LLILC on Linux are the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake.
+The prerequisites for building LLILC on Linux are the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake unioned with the prerequisites for building CoreCLR.
 
 * [GCC](http://gcc.gnu.org) >= 4.7.0 or [Clang](http://clang.llvm.org/) >= 3.5.0
 * [Python](http://python.org) >= 2.7
 * [CMake](http://cmake.org) >= 2.8.8
+* [libunwind](http://www.nongnu.org/libunwind/) >= 1.1
 
 In addition, LLILC requires very recent builds of the [Microsoft fork of LLVM](https://github.com/microsoft/llvm) and [CoreCLR](https://github.com/dotnet/coreclr). Instructions for fetching and building both can be found below.
 
