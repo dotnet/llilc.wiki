@@ -4,7 +4,7 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
   * Follow the instructions at [git-scm downloads](http://git-scm.com/downloads).
     All of the installer's defaults are acceptable.
 
-* Clone Modified LLVM to your PC
+* Clone the Microsoft fork of LLVM to your PC
   * Change directories to where you want to place your clone and run `git` to clone the Microsoft fork of LLVM:
         ```
         > cd c:\dotnet
