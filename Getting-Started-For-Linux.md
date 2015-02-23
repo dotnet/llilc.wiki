@@ -16,31 +16,41 @@ In addition, LLILC requires very recent builds of the [Microsoft fork of LLVM](h
 
 1. Clone and build CoreCLR:
 
-    ```$ git clone https://github.com/dotnet/coreclr
+    ```
+    $ git clone https://github.com/dotnet/coreclr
     $ cd coreclr
     $ ./build.sh
-    $ cd ..```
+    $ cd ..
+    ```
 
 After it completes, the build will indicate where the CoreCLR binaries are available. Make a note of this location (typically binaries/Product/amd64/debug).
 
 2. Clone the Microsoft fork of LLVM:
 
-    ```$ git clone -b MS https://github.com/microsoft/llvm```
+    ```
+    $ git clone -b MS https://github.com/microsoft/llvm
+    ```
 
 3. Clone LLILC:
 
-    ```$ cd llvm/tools
+    ```
+    $ cd llvm/tools
     $ git clone https://github.com/dotnet/llilc
-    $ cd ..```
+    $ cd ..
+    ```
 
 4. Configure LLVM and LLILC:
 
-    ```$ mkdir build
+    ```
+    $ mkdir build
     $ cd build
-    $ cmake -DWITH_CORECLR=../../coreclr/path/to/CoreCLR/binaries ..```
+    $ cmake -DWITH_CORECLR=../../coreclr/path/to/CoreCLR/binaries ..
+    ```
 
 5. Build LLVM and LLILC:
 
-    ```$ make```
+    ```
+    $ make
+    ```
 
 If all goes well, the build will complete without errors.
