@@ -34,6 +34,13 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
 * Install Visual Studio 2013
   * Follow the instructions at [Visual Studio](http://www.visualstudio.com/en-us/products/visual-studio-community-vs) to install the free Community edition of Visual Studio 2013.
 
+* If you want to run [Doxygen](http://www.stack.nl/~dimitri/doxygen/) to produce documentation from
+  your code comments, then in addition do:
+  * Install [Doxygen](http://www.stack.nl/~dimitri/doxygen/) using the instructions on its web site. The LLVM web
+    site is using Doxygen 1.7.6.1 however the 1.8 series added support for Markdown formatting. We would like
+    to use Markdown in our comments, so use the latest version of Doxygen.
+  * Install [graphviz](http://graphviz.org/) using instructions on their site. The current version no longer 
+    modifies your path, so you should manually modify your path so that it includes "dot".
 * Create a Visual Studio Solution for LLVM + LLILC
   * Create a directory to hold the LLVM build output:
 
@@ -47,6 +54,13 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
         ```
         > cd llvm-build
         > cmake -G "Visual Studio 12 2013 Win64" ..\llvm
+        ```
+
+  * However if you also want to run Doxygen, use the following instead:
+
+        ```
+        > cd llvm-build
+        > cmake -G "Visual Studio 12 2013 Win64" ..\llvm -DLLVM_ENABLE_DOXYGEN=ON
         ```
 
   * This will generate `LLVM.sln` inside the `llvm-build` directory.
@@ -64,3 +78,11 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
         ```
         > msbuild LLVM.sln /p:Configuration=Debug /p:Platform=x64 /t:ALL_BUILD
         ```
+  * To run doxgen over the LLILC sources use the following command line:
+
+        ```
+        > msbuild LLVM.sln /p:Configuration=Debug /p:Platform=x64 /t:doxygen-llilc
+        ```
+
+The build steps above can also be done from Visual Studio by going to the solution explorer,
+right clicking the desired project (e.g. ALL_BUILD or doxygen-llilc) and selecting "build".
