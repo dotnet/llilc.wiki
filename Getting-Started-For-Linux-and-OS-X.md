@@ -24,7 +24,7 @@ In addition, LLILC requires very recent builds of the [Microsoft fork of LLVM](h
     $ cd ..
     ```
 
-    After it completes, the build will indicate where the CoreCLR binaries are available. Make a note of this location (typically binaries/Product/amd64/debug).
+    After it completes, the build will indicate where the CoreCLR binaries are available. Make a note of this location (typically binaries/Product/<os>.x64.debug).
 
 2. Clone the Microsoft fork of LLVM:
 
