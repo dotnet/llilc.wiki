@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Background|Background]]
 * [[Getting Started for Windows|Getting Started For Windows]]
-* [[Getting Started for Linux|Getting Started For Linux]]
+* [[Getting Started for Linux and OS X|Getting Started For Linux and OS X]]
 * [[LLILC Coding Conventions and Commenting Style]]
 * [[LLILC Architecture|LLILC Architecture]]
 * [GC Support in LLILC](../blob/master/Documentation/llilc-gc.md)
