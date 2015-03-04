@@ -1,10 +1,10 @@
 # Caveats
 
-Support for LLILC on Linux is still in its early stages. While the instructions below should get you up and running, the workflow is a bit rough around the edges and there are certainly holes with respect to what is supported. The most obvious missing piece is that without following the steps on the [CoreCLR wiki](https://github.com/dotnet/coreclr/wiki/Building-and-Running-CoreCLR-on-Linux) to obtain a version of mscorlib that is functional on Linux, there is no way to run or test the output of the LLILC build.
+Support for LLILC on Linux and OS X is still in its early stages. While the instructions below should get you up and running, the workflow is a bit rough around the edges and there are certainly holes with respect to what is supported. The most obvious missing piece is that without following the steps on the [CoreCLR wiki](https://github.com/dotnet/coreclr/wiki/Building-and-Running-CoreCLR-on-Linux) to obtain a version of mscorlib that is functional on these platforms, there is no way to run or test the output of the LLILC build.
 
 # Prerequisites
 
-The prerequisites for building LLILC on Linux are the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake unioned with the prerequisites for building [CoreCLR](https://github.com/dotnet/coreclr).
+The prerequisites for building LLILC on Linux and OS X are the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake unioned with the prerequisites for building [CoreCLR](https://github.com/dotnet/coreclr).
 
 * [GCC](http://gcc.gnu.org) >= 4.7.0 or [Clang](http://clang.llvm.org/) >= 3.5.0
 * [Python](http://python.org) >= 2.7
