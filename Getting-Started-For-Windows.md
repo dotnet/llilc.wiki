@@ -11,7 +11,7 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
         > git clone -b MS https://github.com/microsoft/llvm
         ```
 
-  * This will create a directory tree under `llvm` the contains the cloned sources.
+  * This will create a directory tree under `llvm` that contains the cloned sources.
 
 * Clone LLILC to your PC
   * Because LLILC is structured as an LLVM tool, it is canonically cloned into the `tools` subdirectory of the LLVM tree created above:
@@ -21,7 +21,7 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
         > git clone https://github.com/dotnet/llilc
         ```
 
-  * This will create a directory tree under `llilc` the contains the cloned sources.
+  * This will create a directory tree under `llilc` that contains the cloned sources.
 
 * Install Python
   * Follow the instructions at [Python Downloads](https://www.python.org/downloads/)
