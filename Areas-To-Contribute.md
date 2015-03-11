@@ -75,7 +75,7 @@ As you work on an issue, it will likely spawn more work.  So enter these as issu
 
 + (*) Add benchmarks for optimization
 
-+ (**) Add web-crawler to *harvest* MSIL tests and execute
++ (\*\*) Add web-crawler to *harvest* MSIL tests and execute
 
 + (***) Generator for random (but legal) MSIL code
   
