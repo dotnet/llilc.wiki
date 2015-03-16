@@ -27,3 +27,8 @@ Example: Build -Build Debug
 CoreCLR test assets divide regression testing process into two steps: build test and run test. During building test, it will create necessary batch files or shell files for each regression test so that regression test could be run. The built test files are located at LLILCTestResult\CoreCLRTestAssets\coreclr\binaries.
 
 Example: BuildTest -Arch x64 -Build Release
+
+# Running Test
+Command RunTest is used to run regression test. LLILC regression suite source is located at LLILCTestResult\CoreCLRTestAssets\coreclr\tests\src\jit. It is a growing suite. LLILC generates different level of dump that are used for comparison to protect the work that have been achieved. At NoDump level, LLILC does not generate any dump. At Summary level, LLILC generates one line summary per method to indicate whether a method is successfully jitted by LLILC JIT. At Verbose level, LLILC generates full LLVM IR dump other than summary. 
+You can specify a JIT that you want to run through -Jit parameter with full path to that JIT. In case there is any dump generated that you want to keep for later comparison, you can specify a result name through -Result parameter. A directory with the specified name will be created under LLILCTestResult to hold the result. You specify dump level through -Dump parameter.  
+Example: RunTest -Arch x64 -Build Release -Jit FullPathToJit -Result ResultName -Dump Summary
