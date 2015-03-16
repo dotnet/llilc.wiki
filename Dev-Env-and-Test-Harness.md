@@ -1,4 +1,4 @@
-Development environment and regression test harness are created to help standardize some of the common development practice and provide regression testing ability. The script is located at LLIILC\test\LLILCEnv.ps1.
+Development environment and regression test harness are created to help standardize some of the common development practice and provide regression testing ability. The script is located at LLILC\test\LLILCEnv.ps1.
 
 # Prerequisites
 1. The following software are installed:
@@ -6,3 +6,10 @@ Development environment and regression test harness are created to help standard
 2. LLVM and LLILC local repositories are created. The location of LLVM source has to be specified with environment variable LLVMSOURCE. LLILC repo can be placed in default location under LLVMSOURCE\tools.
 It will be automatically picked up. The LLILC repo can also be placed out of the LLVM source tree. In this case, environment variable LLILCSOURCE has to be used to specify that location.
 3. A default location will be used for LLVM build directory. You can override the location by specifying environmental variable LLVMBUILD. If LLILC source is at default location in tree, LLILC will be built as part of LLVM solution automatically. If LLILC is placed out of tree, a default LLILC build directory will be used. You can override the location by specifying environmental variable LLILCBUILD.
+
+# Environment Initialization
+1. Create a shortcut to powershell and specify your initialization script. For example, create the shortcut with the following target : C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe -nologo -noexit -executionpolicy remotesigned -c . { C:\yourpathto\LLILC-init.ps1 Ret title "LLILC Term" }
+2. LLILC-init.ps1 is supposed to customize environment variables as you want. If LLILC source is in tree, it should finally invoke "& $Env:LLVMSOURCE\tools\MSILC\test\LLILCEnv.ps1". If out of tree, invoke "& $Env:LLILCSOURCE\test\LLILCEnv.ps1".
+3. LLILCEnv.ps1 validates your software installations and environment variables. It completes the rest of the development environment and test harness setup, including obtaining or updating CoreCLR test assets and CoreCLR runtime etc. Environment settings are reported. 
+5. LLILCEnv.ps1 provides a list of commands for daily development and testing purpose. Use llilc to list all available commands. Use CheckEnv for a list of environment setting.
+
