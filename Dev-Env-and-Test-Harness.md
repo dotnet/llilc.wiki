@@ -6,6 +6,7 @@ Development environment and regression test harness are created to help standard
 2. LLVM and LLILC local repositories are created. The location of LLVM source has to be specified with environment variable LLVMSOURCE. LLILC repo can be placed in default location under LLVMSOURCE\tools.
 It will be automatically picked up. The LLILC repo can also be placed out of the LLVM source tree. In this case, environment variable LLILCSOURCE has to be used to specify that location.
 3. A default location will be used for LLVM build directory. You can override the location by specifying environmental variable LLVMBUILD. If LLILC source is at default location in tree, LLILC will be built as part of LLVM solution automatically. If LLILC is placed out of tree, a default LLILC build directory will be used. You can override the location by specifying environmental variable LLILCBUILD.
+4. Under the hood, LLILC uses CoreCLR's test assets and a CoreCLR Runtime paired with LLILC JIT for testing. The two parts are downloaded automatically with environment initialization and put in a default location. You can override the location by specifying environment variable LLILCTESTRESULT.
 
 # Environment Initialization
 1. Create a shortcut to powershell and specify your initialization script. For example, create the shortcut with the following target : C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe -nologo -noexit -executionpolicy remotesigned -c . { C:\yourpathto\LLILC-init.ps1 Ret title "LLILC Term" }
@@ -13,3 +14,11 @@ It will be automatically picked up. The LLILC repo can also be placed out of the
 3. LLILCEnv.ps1 validates your software installations and environment variables. It completes the rest of the development environment and test harness setup, including obtaining or updating CoreCLR test assets and CoreCLR runtime etc. Environment settings are reported. 
 5. LLILCEnv.ps1 provides a list of commands for daily development and testing purpose. Use llilc to list all available commands. Use CheckEnv for a list of environment setting.
 
+# Building
+In the first time you started development or once in a while, you may want to perform a BuildAll command. BuildAll will configure and build LLVM and LLILC. LLVM solution file LLVM.sln will be created in LLVMBUILD directory by configuring LLVM. If LLILC source is in tree, LLILC JIT project is included in this solution file. If out of tree, a separate LLILC solution file LLILC.sln will be created in LLILCBUILD directory. LLILCJit.dll will be built in the corresponding directory in LLVMBUILD directory if in tree or LLILCBUILD directory if out of tree, based on Arch and Build. This dll file will be automatically copied into corresponding place in CoreCLR Runtime directory. Default value is x64 for Arch and Debug for Build.
+
+Example: BuildAll -Arch x64 -Build Debug -Parallel $True
+
+It is not always necessary to perform a heavy-weight BuildAll command during development. If you made some changes to LLILC only, you just need to do a light-weight Build command. It will only build the LLILCJit.dll and copy it into CoreCLR Runtime directory.
+ 
+Example: Build -Build Debug
