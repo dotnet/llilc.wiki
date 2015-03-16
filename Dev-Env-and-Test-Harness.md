@@ -46,7 +46,7 @@ Example: CheckDiff -Base BaseResultName -Diff DiffResultName -Summary -UseDiffTo
 Because the dumps are usually very big, no standard result are kept in GitHub for this purpose. Developer has to pre-create their baseline for later comparison. 
 
 # Use Cases
-## Developer
+## Developer Usage
 1. Update your master to latest master
 2. Build your baseline JIT: BuildAll or Build
 3. Create a summary baseline: RunTest -Jit baseline-jit -Result SummaryBase -Dump Summary
@@ -64,4 +64,14 @@ Because the dumps are usually very big, no standard result are kept in GitHub fo
    If any LLVM IR diff is not benign, back to step 6 for fixing.
 13. Ready for a pull request. 
 
+## Lab PR Usage
+RunTest   
+Lab PR usage is most simplified version. It only checks for overall pass/fail and does not keep any result.
 
+## Lab Nightly Usage
+1. RunTest -Jit last-known-good-jit -Result SummaryBase -Dump Summary   
+   or a summary result of running last-know-good-jit is kept in SummaryBase
+2. RunTest -Jit latest-jit -Result SummaryDiff -Dump Summary   
+3. CheckDiff -Base SummaryBase -Diff SummaryDiff -Summary  
+4. If CheckDiff result is zero, mark latest-jit as last-known-good-jit. Result SummaryDiff could be kept as SummaryBase.
+5. If CheckDiff result is not zero, send out failure notice to branch owner. Branch owner should analyze the case and bring relevant developer for fixing.
