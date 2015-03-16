@@ -10,7 +10,7 @@ It will be automatically picked up. The LLILC repo can also be placed out of the
 
 # Environment Initialization
 1. Create a shortcut to powershell and specify your initialization script. For example, create the shortcut with the following target : C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe -nologo -noexit -executionpolicy remotesigned -c . { C:\yourpathto\LLILC-init.ps1 Ret title "LLILC Term" }
-2. LLILC-init.ps1 is supposed to customize environment variables as you want. If LLILC source is in tree, it should finally invoke "& $Env:LLVMSOURCE\tools\MSILC\test\LLILCEnv.ps1". If out of tree, invoke "& $Env:LLILCSOURCE\test\LLILCEnv.ps1".
+2. LLILC-init.ps1 is supposed to customize environment variables as you want. If LLILC source is in tree, it should finally invoke "& $Env:LLVMSOURCE\tools\LLILC\test\LLILCEnv.ps1". If out of tree, invoke "& $Env:LLILCSOURCE\test\LLILCEnv.ps1".
 3. LLILCEnv.ps1 validates your software installations and environment variables. It completes the rest of the development environment and test harness setup, including obtaining or updating CoreCLR test assets and CoreCLR runtime etc. Environment settings are reported. 
 5. LLILCEnv.ps1 provides a list of commands for daily development and testing purpose. Use llilc to list all available commands. Use CheckEnv for a list of environment setting.
 
