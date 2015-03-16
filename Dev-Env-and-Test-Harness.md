@@ -29,6 +29,18 @@ CoreCLR test assets divide regression testing process into two steps: build test
 Example: BuildTest -Arch x64 -Build Release
 
 # Running Test
-Command RunTest is used to run regression test. LLILC regression suite source is located at LLILCTestResult\CoreCLRTestAssets\coreclr\tests\src\jit. It is a growing suite. LLILC generates different level of dump that are used for comparison to protect the work that have been achieved. At NoDump level, LLILC does not generate any dump. At Summary level, LLILC generates one line summary per method to indicate whether a method is successfully jitted by LLILC JIT. At Verbose level, LLILC generates full LLVM IR dump other than summary. 
-You can specify a JIT that you want to run through -Jit parameter with full path to that JIT. In case there is any dump generated that you want to keep for later comparison, you can specify a result name through -Result parameter. A directory with the specified name will be created under LLILCTestResult to hold the result. You specify dump level through -Dump parameter.  
+Command RunTest is used to run regression test. LLILC regression suite source is located at LLILCTestResult\CoreCLRTestAssets\coreclr\tests\src\jit. It is a growing suite. LLILC generates different level of dump that are used for comparison to protect the work that have been achieved. 
+* At NoDump level, LLILC does not generate any dump. 
+* At Summary level, LLILC generates one line summary per jitted method.
+* At Verbose level, LLILC generates full LLVM IR dump other than summary. 
+ 
+You can specify a JIT that you want to run through -Jit parameter with full path to that JIT. In case there is any dump generated that you want to keep for later comparison, you can specify a result name through -Result parameter. A directory with the specified name will be created under LLILCTestResult to hold the result. You can specify dump level through -Dump parameter.   
+ 
 Example: RunTest -Arch x64 -Build Release -Jit FullPathToJit -Result ResultName -Dump Summary
+
+# Checking Diff
+It is developer's responsibility to guarantee that no previously successfully jitted methods failed with new development effort. And it is also developer's responsibility to guarantee that all new LLVM IR changes are benign. This can be achieved through checking the diffs between the results of a baseline runtest and a new runtest. Command CheckDiff is used for this purpose. Use switch -Summary to indicate if the results are summary results. Default means verbose results. If there is any diff, the relevant result files are copied into LLILCTestResult\Compare directory. By specifying -UseDiffTool switch, DiffMerge will be automatically popped up for the diffs. 
+ 
+Example: CheckDiff -Base BaseResultName -Diff DiffResultName -Summary -UseDiffTool
+
+Because the dumps are usually very big, no standard result are kept in GitHub for this purpose. Developer has to pre-create their baseline for later comparison. 
