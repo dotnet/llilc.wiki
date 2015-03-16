@@ -44,3 +44,24 @@ It is developer's responsibility to guarantee that no previously successfully ji
 Example: CheckDiff -Base BaseResultName -Diff DiffResultName -Summary -UseDiffTool
 
 Because the dumps are usually very big, no standard result are kept in GitHub for this purpose. Developer has to pre-create their baseline for later comparison. 
+
+# Use Cases
+## Developer
+1. Update your master to latest master
+2. Build your baseline JIT: BuildAll or Build
+3. Create a summary baseline: RunTest -Jit baseline-jit -Result SummaryBase -Dump Summary
+4. Create a verbose baseline: RunTest -Jit baseline-jit -Result VerboseBase -Dump Verbose
+5. Create your own branch
+6. Do the new development or fix issues
+7. Build your new JIT: Build
+8. RunTest -Jit new-jit  
+   If failed with overall pass/failure and no dump, back to step 6 for fixing.
+9. RunTest -Jit new-jit -Result SummaryDiff -Dump Summary
+10. CheckDiff -Base SummaryBase -Diff SummaryDiff -Summary -UseDiffTool  
+   If failed with summary, find out which method is a new failure, back to step 6 for fixing.
+11. RunTest -Jit new-jit -Result VerboseDiff -Dump Verbose
+12. CheckDiff -Base VerboseBase -Diff VerboseDiff -UseDiffTool  
+   If any LLVM IR diff is not benign, back to step 6 for fixing.
+13. Ready for a pull request. 
+
+
