@@ -22,3 +22,8 @@ Example: BuildAll -Arch x64 -Build Debug -Parallel $True
 It is not always necessary to perform a heavy-weight BuildAll command during development. If you made some changes to LLILC only, you just need to do a light-weight Build command. It will only build the LLILCJit.dll and copy it into CoreCLR Runtime directory.
  
 Example: Build -Build Debug
+
+# Building Test
+CoreCLR test assets divide regression testing process into two steps: build test and run test. During building test, it will create necessary batch files or shell files for each regression test so that regression test could be run. The built test files are located at LLILCTestResult\CoreCLRTestAssets\coreclr\binaries.
+
+Example: BuildTest -Arch x64 -Build Release
