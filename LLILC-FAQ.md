@@ -4,16 +4,6 @@
   over-arching aim is to allow easier porting of managed languages to any platform 
   while supporting a spectrum of compilation strategies.
 
-
-+ Q: When will the LLILC AOT (Ahead-Of-Time) compiler be ready?  
-  A: At the moment, CoreCLR does not include an AOT.  We envisage
-  that the LLILC AOT will work in two kinds of environment – those
-  that allow runtime codegen, and those where the entire code is converted to native binary.
-
-+ Q: How does LLILC relate to the .NET Native work?  
-  A: .NET Native provides a broad tool-chain, targeting Windows.  The LLILC AOT could 
-  be used as the compiler component of .NET Native to target other platforms.
-
 + Q: What targets will LLILC generate code for?  
   A: Initially x64.  In future: any target that LLVM supports is 
   possible (x86,  ARM-64, ...)
@@ -56,4 +46,12 @@
   detector); or super-optimizing code (eg: auto-vectorizer, auto-parallelizer); 
   or test-case reduction.
 
++ Q: When will the LLILC AOT (Ahead-Of-Time) compiler be ready?  
+  A: At the moment, CoreCLR does not include an AOT.  We envisage
+  that the LLILC AOT will work in two kinds of environment – those
+  that allow runtime codegen, and those where the entire code is converted to native binary.
+
++ Q: How does LLILC relate to the .NET Native work?  
+  A: .NET Native provides a broad tool-chain, targeting Windows.  The LLILC AOT could 
+  be used as the compiler component of .NET Native to target other platforms.
 
