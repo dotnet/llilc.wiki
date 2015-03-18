@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Background|Background]]
+* [[FAQ|LLILC FAQ]]
 * [[Getting Started for Windows|Getting Started For Windows]]
 * [[Getting Started for Linux and OS X|Getting Started For Linux and OS X]]
 * [[LLILC Coding Conventions and Commenting Style]]
