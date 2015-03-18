@@ -4,6 +4,7 @@ We pronounce it 'lilac'.  LLILC is a JIT and AOT compiler for C#.  They work wit
 
 
 * [[Background|Background]]
+* [[FAQ|FAQ]]
 * [[Getting Started for Windows|Getting Started For Windows]]
 * [[Getting Started for Linux and OS X|Getting Started For Linux and OS X]]
 * [[LLILC Coding Conventions and Commenting Style|LLILC-Coding-Conventions-and-Commenting-Style]]
