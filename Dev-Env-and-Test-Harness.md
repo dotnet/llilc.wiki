@@ -28,7 +28,7 @@ CoreCLR test assets divide regression testing process into two steps: build test
 
 Example: BuildTest -Arch x64 -Build Release
 
-As of now, only release version of CoreCLR Runtime is available. Debug version of CoreCLR Runtime support will be added when it is available.
+Build option determines which version of CoreCLR Runtime to use during BuildTest. As of now, only release version of CoreCLR Runtime is available. Debug version of CoreCLR Runtime support will be added when it is available. You can run either debug or release version of LLILC JIT with release version of CoreCLR Runtime.
 
 # Running Test
 Command RunTest is used to run regression test. LLILC regression suite source is located at LLILCTestResult\CoreCLRTestAssets\coreclr\tests\src\jit. It is a growing suite. LLILC generates different level of dump that are used for comparison to protect the work that have been achieved. 
@@ -40,7 +40,7 @@ You can specify a JIT that you want to run through -Jit parameter with full path
  
 Example: RunTest -Arch x64 -Build Release -Jit FullPathToJit -Result ResultName -Dump Summary
 
-As of now, only release version of CoreCLR Runtime is available. Debug version of CoreCLR Runtime support will be added when it is available.
+Build option determines which version of CoreCLR Runtime to use during RunTest. As of now, only release version of CoreCLR Runtime is available. Debug version of CoreCLR Runtime support will be added when it is available. You can run either debug or release version of LLILC JIT with release version of CoreCLR Runtime.
 
 # Checking Diff
 It is developer's responsibility to guarantee that no previously successfully jitted methods failed with new development effort. And it is also developer's responsibility to guarantee that all new LLVM IR changes are benign. This can be achieved through checking the diffs between the results of a baseline runtest and a new runtest. Command CheckDiff is used for this purpose. Use switch -Summary to indicate if the results are summary results. Default means verbose results. With verbose CheckDiff, the return value is the number of result files that are different. With summary Checkdiff, the return value is the number of methods that were successfully jitted with baseline JIT but now fail with new JIT. The return value of zero means it passed the check. In this case, new JIT could pass more methods than baseline JIT. If there is any diff, the relevant result files are copied into LLILCTestResult\Compare directory. By specifying -UseDiffTool switch, DiffMerge will be automatically popped up for the diffs. 
