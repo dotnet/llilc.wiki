@@ -28,7 +28,8 @@ CoreCLR test assets divide regression testing process into two steps: build test
 
 Example: BuildTest -Arch x64 -Build Release
 
-Build option determines which version of CoreCLR Runtime to use during BuildTest. As of now, only release version of CoreCLR Runtime is available. Debug version of CoreCLR Runtime support will be added when it is available. You can run either debug or release version of LLILC JIT with release version of CoreCLR Runtime.
+Build option determines which version of CoreCLR Runtime to use during BuildTest. __As of now, only release version of CoreCLR Runtime is available. Debug version of CoreCLR Runtime support will be added when it is available. You can run either debug or release version of LLILC JIT with release version of CoreCLR Runtime.__ 
+Because of this __'-Build Release'__ is currently the default flag in the BuildTest step.
 
 # Running Test
 Command RunTest is used to run regression test. LLILC regression suite source is located at LLILCTestResult\CoreCLRTestAssets\coreclr\tests\src\jit. It is a growing suite. LLILC generates different level of dump that are used for comparison to protect the work that have been achieved. 
