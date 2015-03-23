@@ -22,7 +22,11 @@ We can summarize these as follows:
 
 * To describe function return value, start a new paragraph with the \returns command
 
-* For public classes and class members, put the Doxygen comments in the header file. For private classes or members put the comments in the implementation file.
+* For classes and class members that are declared in a header, put the Doxygen comments there. Otherwise put the comments in the implementation file.
+
+* For virtual methods, put the documentation on the method declaration in the base class that first introduced
+the method. Do not put documentation on the method overrides. In the Doxygen output the comments from the
+base class method will also be shown for the overriding methods.
 
 In addition to these recommendations from the LLVM coding standards I have the following recommendations:
 
