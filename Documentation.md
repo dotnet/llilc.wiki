@@ -9,6 +9,7 @@
 * [LLILC Architecture Overview](../blob/master/Documentation/llilc-arch.md)
 
 ### Supporting managed constructs in LLVM
+* [LLILC MSIL Reader](../blob/master/Documentation/llilc-reader.md)
 * [GC Support in LLILC](../blob/master/Documentation/llilc-gc.md)
 * [EH Support in LLILC](../blob/master/Documentation/llilc-jit-eh.md)
 
