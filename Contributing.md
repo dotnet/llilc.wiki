@@ -18,7 +18,7 @@ This will run clang-format.exe over all of the LLILC source, and print any forma
 
 If you do not have clang-format on your path, you can specify where the script should look for clang-format:
 
-utils\ccformat.py --clang-format <full path to clang-format>
+utils\ccformat.py --clang-format \<full path to clang-format\>
 
 If you do not want to see the diffs, but only want to know if you have formatting errors, you can run with --hide-diffs:
 
