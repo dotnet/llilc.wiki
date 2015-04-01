@@ -1,6 +1,7 @@
 ## LLILC Coding Guidelines
 ### General Coding Guidelines
-The LLILC project is structured as a subproject of LLVM so we are using the same coding conventions as LLVM. The LLVM coding conventions are at <http://llvm.org/docs/CodingStandards.html>.
+The LLILC project is structured as a subproject of LLVM so we are using the same coding conventions as LLVM. The LLVM coding conventions are at <http://llvm.org/docs/CodingStandards.html>.  We use clang-format to check/enforce some formatting rules, as described on our [[Code Formatting|Code-Formatting]] page.
+
 ### Commenting Guidelines
 In particular <http://llvm.org/docs/CodingStandards.html#commenting> has guidelines for commenting code and using Doxygen markup. For a complete description of Doxygen markup see <http://www.doxygen.org/manual/docblocks.html>.
 
