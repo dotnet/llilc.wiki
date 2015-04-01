@@ -1,6 +1,6 @@
 # Code Formatting
 
-The LLILC project is structured as a subproject of LLVM so we are using the same coding conventions as LLVM. To maintain these conventions, we require all contributors to run our code formatting script over their changes before submitting a pull request. The code formatting script is found at LLILC\utils\ccformat.py.
+The LLILC project is structured as a subproject of LLVM so we are using the same coding conventions as LLVM. See [[Coding Conventions|LLILC-Coding-Conventions-and-Commenting-Style]] for more details.  To maintain these conventions, we require all contributors to run our code formatting script over their changes before submitting a pull request. The code formatting script is found at LLILC\utils\ccformat.py.
 
 ## Prerequisites
 
