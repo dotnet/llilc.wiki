@@ -4,6 +4,15 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
   * Follow the instructions at [git-scm downloads](http://git-scm.com/downloads).
     All of the installer's defaults are acceptable.
 
+* Clone and build CoreCLR:
+    ```
+    $ git clone https://github.com/dotnet/coreclr
+    $ cd coreclr
+    $ .\build.cmd
+    $ cd ..
+    ```
+    After it completes, the build will indicate where the CoreCLR binaries are available. Make a note of this location (typically bin/Product/Windows_NT.x64.debug).
+
 * Clone the Microsoft fork of LLVM to your PC
   * Change directories to where you want to place your clone and run `git` to clone the Microsoft fork of LLVM:
         ```
@@ -53,8 +62,9 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
 
         ```
         > cd llvm-build
-        > cmake -G "Visual Studio 12 2013 Win64" ..\llvm
+        > cmake -G "Visual Studio 12 2013 Win64" ..\llvm -DWITH_CORECLR=<coreclr path>\bin\Product\$platform.$arch.$build>
         ```
+        note: for Windows $platform should resolve to 'Windows_NT'
 
   * However if you also want to run Doxygen, use the following instead:
 
