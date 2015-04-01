@@ -1,49 +1,13 @@
-## Contributing Guidelines
+# Contributing Guidelines
 
-## Code Formatting
+## Workflow
+We follow the [standard GitHub workflow](https://guides.github.com/introduction/flow/).  To submit changes, please create a personal fork of the LLILC repo, push your changes there, and issue a pull request to merge those changes into the master branch of the main repository.  Please be sure to perform the appropriate formatting and testing as described below before submitting your pull request.  Whenever possible, please divide any changes you want to make into a series of small, incremental changes that can be submitted and reviewed independently; this makes the code easier to review (allowing for higher quality review feedback), keeps your work aligned with LLILC's direction and architecture along the way (avoiding wasted time pursuing a direction that ultimately gets abandoned), and spares you the pain of keeping large outstanding changes up-to-date with tip-of-tree.
 
-The LLILC project is structured as a subproject of LLVM so we are using the same coding conventions as LLVM. To maintain these conventions, we require all contributors to run our code formatting script over their changes before submitting a pull request. The code formatting script is found at LLILC\utils\ccformat.py.
+## Coding Conventions and Formatting
+Any code being submitted must be formatted per [[these instructions|Code-Formatting]].  We follow LLVM's coding conventions, as described on our [[Coding Conventions|LLILC-Coding-Conventions-and-Commenting-Style]] page.
 
-### Prerequisites
-
-* clang-format should be on your path. clang-format can either be installed by downloading Clang's prebuilt binaries from LLVM directly (http://llvm.org/releases/download.html) or building clang from source.
-
-### Checking Formatting
-
-To check the formatting of any submissions, contributors should run from their main LLILC enlistment directory:
-
-utils\ccformat.py
-
-This will run clang-format.exe over all of the LLILC source, and print any formatting errors that it found.
-
-If you do not have clang-format on your path, you can specify where the script should look for clang-format:
-
-utils\ccformat.py --clang-format \<full path to clang-format\>
-
-If you do not want to see the diffs, but only want to know if you have formatting errors, you can run with --hide-diffs:
-
-utils\ccformat.py --hide-diffs
-
-### Fixing Formatting errors
-
-If ccformat.py informs you that there are diffs between your code and the formatted version returned by clang-format, contributors need to run with --fix to automatically fix formmating errors:
-
-utils\ccformat.py --fix
-
-### Running clang-tidy
-
-Currently, we do not run clang-tidy by default with ccformat.py. If a contributor would like to run clang-tidy, he can run ccformat.py with --tidy:
-
-utils\ccformat.py --tidy
-
-There are various options contributors can pass to clang-tidy which can be seen by running:
-
-utils\ccformat.py --help
-
-### Running ccformat without clang-format
-
-Contributors may choose to run ccformat.py without running clang-format (when running tidy, for example). To do so, run ccformat.py with the --noformat switch:
-
-utils\ccformat.py --noformat
+## Testing
+The [[test harness|Dev-Env-and-Test-Harness]] page describes the tests we expect to be run for each submission and how to run them.
 
 ## Open Areas
+Looking for an area to contribute?  See our [[list of open areas|Areas-To-Contribute]].
