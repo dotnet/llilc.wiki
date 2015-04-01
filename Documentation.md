@@ -1,8 +1,10 @@
 ## Developer Guides
 
-* [[Getting Started for Windows|Getting Started For Windows]]
-* [[Getting Started For Linux and OS X|Getting Started For Linux and OS X]]
-* [[LLILC Coding Conventions and Commenting Style|LLILC-Coding-Conventions-and-Commenting-Style]]
+* [[Getting Started for Windows]]
+* [[Getting Started For Linux and OS X]]
+* [[Building and Testing|Dev Env and Test Harness]]
+* [[Contribution Guide|Contributing]]
+* [[LLILC Coding Conventions and Commenting Style]]
 
 ## Architecture
 
