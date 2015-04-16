@@ -3,7 +3,7 @@ LLILC's test harness uses CoreCLR's test assets as underlying engine. It provide
 There are three steps in LLILC testing: building tests, running tests, checking results.
 * Building tests:
 
-Building tests is performed with CoreCLR script directly. A coreclr build automatically performs building tests. If it is done already, you can choose to skip this step. If you want to build test as a separate step, do the following:
+Building tests is performed with CoreCLR script directly. A CoreCLR build automatically performs building tests. If it is done already, you can choose to skip this step. If you want to build test as a separate step, do the following:
 
  ```
 cd C:\coreclr\tests
@@ -24,6 +24,6 @@ llilc_runtest --help for more information.
 
 Use llilc_checkpass to check the results. It takes two test results, using one as base result, one as diff result to perform the checking. This step is LLILC-specific. Because LLILC is still under early stage of development, we need to guarantee that any function that was successfully jitted by LLILC is not broken by new change. 
  ```
-llilc_runtest -b C:\results\base -d C:\results\diff
+llilc_checkpass -b C:\results\base -d C:\results\diff
  ```
 llilc_checkpass for more information.
