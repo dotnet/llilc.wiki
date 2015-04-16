@@ -1,4 +1,4 @@
-LLILC's test harness uses CoreCLR's test assets and provides a LLILC-specific wrapper above it. The test harness is located at llilc\test. Please add this path to your PATH environment variable before using it.
+LLILC's test harness uses CoreCLR's test assets as underlying engine. It provides an LLILC-specific wrapper layer above it. The test harness is located at llilc\test. Please add this path to your PATH environment variable before using it.
 
 There are three steps in LLILC testing: building tests, running tests, checking results.
 * Building tests:
@@ -24,9 +24,3 @@ This step is LLILC-specific. Because LLILC is still under early stage of develop
 llilc_runtest -b C:\results\base -d C:\results\diff
  ```
 llilc_checkpass for more information.
-
-
-
-
-
-The LLILC test scripts are located at llilc\test, including llilc_runtest.py and llilc_checkpass.py. 
