@@ -66,6 +66,6 @@ Step 8: Check your change does not cause bad LLVM IR change.
 ```
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d verbose -r <DIFF_RESULT_PATH>
 ```
-Use any diff tool to compare <BASE_RESULT_PATH> and <DIFF_RESULT_PATH>. If there is bad LLVM IR change, back to step 5 for fixing.
+Use any diff tool to compare \<BASE_RESULT_PATH\> and \<DIFF_RESULT_PATH\>. If there is bad LLVM IR change, back to step 5 for fixing.
 
 Step 9: Now you are ready for a pull request. 
