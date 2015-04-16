@@ -22,7 +22,7 @@ llilc_runtest --help for more information.
 
 * Checking results:
 
-Use llilc_checkpass to check the results. This step is LLILC-specific. Because LLILC is still under early stage of development, we need to guarantee that any function that was successfully jitted by LLILC is not broken by new change. 
+Use llilc_checkpass to check the results. It takes two test result, using one as base result, one as diff result to perform the checking. This step is LLILC-specific. Because LLILC is still under early stage of development, we need to guarantee that any function that was successfully jitted by LLILC is not broken by new change. 
  ```
 llilc_runtest -b C:\results\base -d C:\results\diff
  ```
