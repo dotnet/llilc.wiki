@@ -4,6 +4,10 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
   * Follow the instructions at [git-scm downloads](http://git-scm.com/downloads).
     All of the installer's defaults are acceptable.
 
+* Install CMake
+  * Follow the instructions at [CMake Install](http://www.cmake.org/install/)
+  * Make sure to select "Add CMake to the system PATH for all users" when running the installer (all other defaults are acceptable).
+
 * Clone and build CoreCLR:
     ```
     $ git clone https://github.com/dotnet/coreclr
@@ -36,10 +40,6 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
   * Follow the instructions at [Python Downloads](https://www.python.org/downloads/)
   * Choose Python 2.7.9 for Windows
 
-* Install CMake
-  * Follow the instructions at [CMake Install](http://www.cmake.org/install/)
-  * Make sure to select "Add CMake to the system PATH for all users" when running the installer (all other defaults are acceptable).
-
 * Install Visual Studio 2013
   * Follow the instructions at [Visual Studio](http://www.visualstudio.com/en-us/products/visual-studio-community-vs) to install the free Community edition of Visual Studio 2013.
 
@@ -70,7 +70,7 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
 
         ```
         > cd llvm-build
-        > cmake -G "Visual Studio 12 2013 Win64" ..\llvm -DLLVM_ENABLE_DOXYGEN=ON
+        > cmake -G "Visual Studio 12 2013 Win64" ..\llvm -DLLVM_ENABLE_DOXYGEN=ON -DWITH_CORECLR=<coreclr path>\bin\Product\$platform.$arch.$build>
         ```
 
   * This will generate `LLVM.sln` inside the `llvm-build` directory.
