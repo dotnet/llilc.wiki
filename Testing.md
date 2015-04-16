@@ -8,10 +8,10 @@ Building tests is performed with CoreCLR script directly. A coreclr build automa
 cd C:\coreclr\tests
 buildtest.cmd clean
  ```
-See https://github.com/dotnet/coreclr/wiki/Test-instructions for more information.
+https://github.com/dotnet/coreclr/wiki/Test-instructions for more information.
 
 * Running tests:
-Use llilc_runtest.py to run tests. It provides a layer of wrapping around CoreCLR runtest script. With specified LLILC JIT and pre-built CoreCLR runtime, llilc_runtest runs CoreCLR testing. You can choose to create a running result if you want to. The result contains LLILC specific dumps: per function summary or detailed LLVM IR dumps for each function in the test cases. You need to run this script from coreclr\tests directory.
+Use llilc_runtest.py to run tests. It provides a layer of wrapping around CoreCLR runtest script. With specified LLILC JIT and pre-built CoreCLR runtime, llilc_runtest runs CoreCLR testing. You can choose to create a running result if you want to. The result contains LLILC specific dumps: per function summary or detailed LLVM IR dumps. You need to run this script from coreclr\tests directory.
  ```
 cd C:\coreclr\tests
 llilc_runtest -d verbose -j C:\llvm-build\bin\Debug\llilcjit.dll -c C:\coreclr\bin\Product\Windows_NT.x64.Debug -r C:\results\base 
