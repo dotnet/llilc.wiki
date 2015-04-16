@@ -33,9 +33,9 @@ It is required that developer has to guarantee all LLVM IR changes are benign. I
 
 ## Use Cases
 ### Developer Use Case
-Step 1: Update CoreCLR to latest and build CoreCLR
+Step 1: Update CoreCLR to latest, and build CoreCLR
 
-Step 2: Update LLILC master to latest and build your baseline JIT
+Step 2: Update LLILC master to latest, and build your baseline JIT
 
 Step 3: Create a verbose baseline result: 
 
@@ -44,7 +44,7 @@ llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d verbose -r <BASE_RESULT
 ```
 Step 4: Create your own branch
 
-Step 5: Do the new development or fix issues on your branch and build your new diff JIT
+Step 5: Do new development or fix issues on your branch, and build your new diff JIT
 
 Step 6: Check your change pass overall testing:
 
