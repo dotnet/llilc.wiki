@@ -1,3 +1,4 @@
+# Test Harness
 LLILC's test harness uses CoreCLR's test assets as underlying engine. It provides an LLILC-specific wrapper layer above it. The test harness is located at llilc\test. Please add this path to your PATH environment variable before using it.
 
 There are three steps in LLILC testing: building tests, running tests, checking results.
@@ -28,7 +29,7 @@ llilc_checkpass -b C:\results\base -d C:\results\diff
  ```
 llilc_checkpass for more information.
 
-It is required that the developer has to guarantee all LLVM IR changes are benign. It can be achieved with any diff tool.
+It is required that developer has to guarantee all LLVM IR changes are benign. It can be achieved with any diff tool.
 
 # Use Cases
 ## Developer Use Case
