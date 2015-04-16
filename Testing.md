@@ -33,27 +33,27 @@ It is required that developer has to guarantee all LLVM IR changes are benign. I
 
 ## Use Cases
 ### Developer Use Case
-1. Update CoreCLR to latest and build CoreCLR
+Step 1: Update CoreCLR to latest and build CoreCLR
 
-2. Update LLILC master to latest and build your baseline JIT
+Step 2: Update LLILC master to latest and build your baseline JIT
 
-3. Create a verbose baseline result: 
+Step 3: Create a verbose baseline result: 
 
 ```
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d verbose -r <BASE_RESULT_PATH>
 ```
-4. Create your own branch
+Step 4: Create your own branch
 
-5. Do the new development or fix issues on your branch and build your new diff JIT
+Step 5: Do the new development or fix issues on your branch and build your new diff JIT
 
-6. Check your change pass overall testing:
+Step 6: Check your change pass overall testing:
 
 ```
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
 ```
 If failed, back to step 5 for fixing.
 
-7. Check you change does not cause new jitting failure: 
+Step 7: Check you change does not cause new jitting failure: 
 
 ```
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
@@ -61,11 +61,11 @@ llilc_checkpass -b <BASE_RESULT_PATH> -d <DIFF_RESULT_PATH>
 ```
 If failed, back to step 5 for fixing.
 
-8. Check your change does not cause bad LLVM IR change.
+Step 8: Check your change does not cause bad LLVM IR change.
 
 ```
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d verbose -r <DIFF_RESULT_PATH>
 ```
 Use any diff tool to compare <BASE_RESULT_PATH> and <DIFF_RESULT_PATH>. If there is bad LLVM IR change, back to step 5 for fixing.
 
-9. Now you are ready for a pull request. 
+Step 9: Now you are ready for a pull request. 
