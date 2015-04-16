@@ -47,8 +47,10 @@ llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
 ```
 If failed, back to step 5 for fixing.
 7. Check you change does not cause new jitting failure: 
+```
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
 llilc_checkpass -b <BASE_RESULT_PATH> -d <DIFF_RESULT_PATH>
+```
 If failed, back to step 5 for fixing.
 8. Check your change does not cause bad LLVM IR change.
 ```
