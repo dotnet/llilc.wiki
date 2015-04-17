@@ -27,7 +27,7 @@ Use llilc_checkpass to check the results. It takes two test results, using one a
  ```
 llilc_checkpass -b C:\results\base -d C:\results\diff
  ```
-llilc_checkpass for more information.
+llilc_checkpass --help for more information.
 
 It is required that developer has to guarantee all LLVM IR changes are benign. It can be achieved with any diff tool.
 
