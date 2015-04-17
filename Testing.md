@@ -82,13 +82,13 @@ llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
 Step 1. Create a summary result with last-known-good JIT as a baseline or use a previous last-known-good summary result as a baseline
 ```
 cd  coreclr\tests
-llilc_runtest -j <LAST-KNOWN-GOOD-JIT-PATH> -c <CORECLR_RUNTIME_PATH> -d summary -c <BASE_RESULT_PATH>
+llilc_runtest -j <LAST_KNOWN_GOOD_JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d summary -c <BASE_RESULT_PATH>
 ```
 
 Step 2. Create a summary result with latest JIT as diff result
 ```
 cd coreclr\tests
-llilc_runtest -j <LASTEST-JIT-PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
+llilc_runtest -j <LASTEST_JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
 ```
 
 Step 3. Check if there is any new jitting failure
