@@ -72,7 +72,7 @@ Use any diff tool to compare \<BASE_RESULT_PATH\> and \<DIFF_RESULT_PATH\>. If t
 Step 9: Now you are ready for a pull request. 
 
 ### Lab CI Usage
-Lab CI usage is most simplified version. It only checks for overall pass/fail and does not keep any result.
+Lab CI usage is the most simplified version. It only checks for overall pass/fail and does not keep any result.
 ```
 cd coreclr\tests
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
@@ -99,6 +99,10 @@ cd coreclr\tests
 llilc_checkpass -b <BASE_RESULT_PATH> -d <DIFF_RESULT_PATH>
 ```
 
-Step 4.If llilc_Checkpass result is 0, mark latest JIT as last-known-good JIT. Result \<DIFF_RESULT_PATH\> could be kept as last-known-good summary result.
+Step 4. If llilc_checkpass result is negative, there is unexpected error.
 
-Step 5.If llilc_checkpass result is 1, send out failure notice to branch owner. Branch owner should analyze the case and bring relevant developer for fixing.
+Step 5.If llilc_Checkpass result is 0, mark latest JIT as last-known-good JIT. Result \<DIFF_RESULT_PATH\> could be kept as last-known-good summary result.
+
+Step 6.If llilc_checkpass result is 1, send out failure notice to branch owner. Branch owner should analyze the case and bring relevant developer for fixing.
+
+
