@@ -91,8 +91,6 @@ cd coreclr\tests
 llilc_runtest -j <LASTEST-JIT-PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
 ```
 
-RunTest -Jit latest-jit -Result SummaryDiff -Dump Summary
-
 Step 3. Check if there is any new jitting failure
 ```
 cd coreclr\tests
