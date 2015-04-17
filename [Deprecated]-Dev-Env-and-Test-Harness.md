@@ -1,3 +1,9 @@
+**NOTE:** The instructions on this page are obsolete.  You can find current build instructions on the Getting Started pages (for [[Windows|Getting-Started-For-Windows]] or [[Linux and OS X|Getting-Started-For-Linux-and-OS-X]]), and current test instructions on the [[Testing]] page.
+
+
+***
+
+
 Development environment and regression test harness are created to help standardize some of the common development practice and provide regression testing ability. The script is located at LLILC\test\LLILCEnv.ps1.
 
 # Prerequisites
