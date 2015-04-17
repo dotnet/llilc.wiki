@@ -14,7 +14,7 @@ We follow the standard [GitHub workflow](https://guides.github.com/introduction/
 Any code being submitted must be formatted per [[these instructions|Code-Formatting]].  We follow LLVM's coding conventions, as described on our [[Coding Conventions|LLILC-Coding-Conventions-and-Commenting-Style]] page.
 
 ## Testing
-The [[test harness|Dev-Env-and-Test-Harness]] page describes the tests we expect to be run for each submission and how to run them.
+The [[test harness|Testing]] page describes the tests we expect to be run for each submission and how to run them.
 
 ## Open Areas
 Looking for an area to contribute to?  See our [[list of open areas|Areas-To-Contribute]].
