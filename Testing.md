@@ -56,6 +56,7 @@ If failed, back to step 5 for fixing.
 Step 7: Check you change does not cause new jitting failure: 
 
 ```
+cd coreclr\tests
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
 llilc_checkpass -b <BASE_RESULT_PATH> -d <DIFF_RESULT_PATH>
 ```
@@ -69,3 +70,35 @@ llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d verbose -r <DIFF_RESULT
 Use any diff tool to compare \<BASE_RESULT_PATH\> and \<DIFF_RESULT_PATH\>. If there is bad LLVM IR change, back to step 5 for fixing.
 
 Step 9: Now you are ready for a pull request. 
+
+### Lab CI Usage
+Lab CI usage is most simplified version. It only checks for overall pass/fail and does not keep any result.
+```
+cd coreclr\tests
+llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
+```
+
+### Lab Nightly Usage
+Step 1. Create a summary result with last-known-good JIT as a baseline or use a previous last-known-good summary result as a baseline
+```
+cd  coreclr\tests
+llilc_runtest -j <LAST-KNOWN-GOOD-JIT-PATH> -c <CORECLR_RUNTIME_PATH> -d summary -c <BASE_RESULT_PATH>
+```
+
+Step 2. Create a summary result with latest JIT as diff result
+```
+cd coreclr\tests
+llilc_runtest -j <LASTEST-JIT-PATH> -c <CORECLR_RUNTIME_PATH> -d summary -r <DIFF_RESULT_PATH>
+```
+
+RunTest -Jit latest-jit -Result SummaryDiff -Dump Summary
+
+Step 3. Check if there is any new jitting failure
+```
+cd coreclr\tests
+llilc_checkpass -b <BASE_RESULT_PATH> -d <DIFF_RESULT_PATH>
+```
+
+Step 4.If llilc_Checkpass result is 0, mark latest JIT as last-known-good JIT. Result \<DIFF_RESULT_PATH\> could be kept as last-known-good summary result.
+
+Step 5.If llilc_checkpass result is 1, send out failure notice to branch owner. Branch owner should analyze the case and bring relevant developer for fixing.
