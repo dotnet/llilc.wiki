@@ -71,14 +71,14 @@ Use any diff tool to compare \<BASE_RESULT_PATH\> and \<DIFF_RESULT_PATH\>. If t
 
 Step 9: Now you are ready for a pull request. 
 
-### Lab CI Usage
+### Lab CI Use Case
 Lab CI usage is the most simplified version. It only checks for overall pass/fail and does not keep any result.
 ```
 cd coreclr\tests
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
 ```
 
-### Lab Nightly Usage
+### Lab Nightly Use Case
 Step 1. Create a summary result with last-known-good JIT as a baseline or use a previous last-known-good summary result as a baseline
 ```
 cd  coreclr\tests
