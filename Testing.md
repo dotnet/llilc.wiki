@@ -99,7 +99,7 @@ llilc_checkpass -b <BASE_RESULT_PATH> -d <DIFF_RESULT_PATH>
 
 Step 4. If llilc_checkpass result is negative, there is unexpected error.
 
-Step 5.If llilc_Checkpass result is 0, mark latest JIT as last-known-good JIT. Result \<DIFF_RESULT_PATH\> could be kept as last-known-good summary result.
+Step 5.If llilc_checkpass result is 0, mark latest JIT as last-known-good JIT. Result \<DIFF_RESULT_PATH\> could be kept as last-known-good summary result.
 
 Step 6.If llilc_checkpass result is 1, send out failure notice to branch owner. Branch owner should analyze the case and bring relevant developer for fixing.
 
