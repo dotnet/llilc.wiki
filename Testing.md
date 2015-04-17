@@ -40,6 +40,7 @@ Step 2: Update LLILC master to latest, and build your baseline JIT
 Step 3: Create a verbose baseline result: 
 
 ```
+cd coreclr\tests
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH> -d verbose -r <BASE_RESULT_PATH>
 ```
 Step 4: Create your own branch
@@ -49,6 +50,7 @@ Step 5: Do new development or fix issues on your branch, and build your new diff
 Step 6: Check your change pass overall testing:
 
 ```
+cd coreclr\tests
 llilc_runtest -j <JIT_PATH> -c <CORECLR_RUNTIME_PATH>
 ```
 If failed, back to step 5 for fixing.
