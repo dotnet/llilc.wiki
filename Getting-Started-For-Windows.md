@@ -88,7 +88,7 @@ Note: all commands are typed from a Windows Command Prompt, and `c:\dotnet` may 
         ```
         > msbuild LLVM.sln /p:Configuration=Debug /p:Platform=x64 /t:ALL_BUILD
         ```
-  * To run doxgen over the LLILC sources use the following command line:
+  * To run doxygen over the LLILC sources use the following command line:
 
         ```
         > msbuild LLVM.sln /p:Configuration=Debug /p:Platform=x64 /t:doxygen-llilc
