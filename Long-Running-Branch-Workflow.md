@@ -9,7 +9,7 @@ Occasionally, however, we'll need to make changes that simultaneously
  - Are likely to destabilize the codebase until complete
  - Don't have a reasonably efficient incremental implementation path available
 
-For such changes, it makes sense to work in a long-lived branch, then retroactively parcel out the change into non-destabilizing pieces, as incremental as possible, for integration back into the master branch.  When key features meet these criteria, we may create a long-lived branch on the main repo where the work will occur, to publicize it and facilitate collaboration/review in even the early tentative stages.  For example, the initial bring-up of exception handling support and precise garbage collection support are both following this model.
+For such changes, it makes sense to work in a long-lived branch, then retroactively parcel out the change into non-destabilizing pieces, as incremental as possible, for integration back into the master branch.  When key features meet these criteria, we may create a long-lived branch on the main repo where the work will occur, to publicize it and facilitate collaboration/review in even the early tentative stages.  For example, the initial bring-up of [[exception handling support|https://github.com/dotnet/llilc/tree/EH]] and [[precise garbage collection support|https://github.com/dotnet/llilc/tree/GC]] are both following this model.
 
 The expected workflow for long-lived branches in the main repo is:
  1. The branch maintainer(s) will regularly push merges from master to the long-lived branch
