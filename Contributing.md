@@ -1,7 +1,7 @@
 # Contribution Guide
 
 ## Workflow
-We follow the standard [GitHub workflow](https://guides.github.com/introduction/flow/).
+We follow the standard [GitHub workflow](https://guides.github.com/introduction/flow/).  We like to track ongoing work using GitHub issues as described on the [[Developer Workflow]] page of our wiki.
  - To submit changes, please create a personal fork of the LLILC repo, push your changes there, and issue a pull request to merge those changes into the master branch of the main repository.
  - Please be sure to perform the appropriate [formatting](#coding-conventions-and-formatting) and [testing](#testing) as described below before submitting your pull request.
  - Whenever possible, please divide any changes you want to make into a series of small, incremental changes that can be submitted and reviewed independently.  Doing so will
