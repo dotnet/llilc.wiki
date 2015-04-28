@@ -9,7 +9,7 @@ The typical issue flow is as follows:
 - Have a great idea, or find a bug, and open issue.
 - Issue is discussed on GitHub and a direction is established.
 - Somebody signs up to do the work and potentially a sprint milestone is assigned if the work directly effects a particular near term project [goal](https://github.com/dotnet/llilc/blob/master/Documentation/llilc-milestones.md). 
-- On going notes on the implementation are added to the issue as work progresses.
+- Ongoing notes on the implementation are added to the issue as work progresses.
 - Work is completed, tested, PR'd, and merged in.
 - Issue is closed
 
