@@ -77,7 +77,7 @@ As you work on an issue, it will likely spawn more work.  So enter these as issu
 
 + (\*\*) Add web-crawler to *harvest* MSIL tests and execute
 
-+ (***) Generator for random (but legal) MSIL code
++ (***) Generator for random (but legal) MSIL code [#503](https://github.com/dotnet/llilc/issues/503)
   
 + (**) Bugs
   +  If you want to fix an existing bug, assign to yourself and go
