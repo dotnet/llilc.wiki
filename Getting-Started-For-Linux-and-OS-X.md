@@ -6,7 +6,8 @@ Support for LLILC on Linux and OS X is still in its early stages. While the inst
 
 The prerequisites for building LLILC on Linux and OS X are the same as the [prerequisites for building LLVM](http://llvm.org/docs/GettingStarted.html#software) with CMake unioned with the prerequisites for building [CoreCLR](https://github.com/dotnet/coreclr).
 
-* [GCC](http://gcc.gnu.org) >= 4.7.0 or [Clang](http://clang.llvm.org/) >= 3.5.0
+* [GCC](http://gcc.gnu.org) >= 4.7.0
+* [Clang](http://clang.llvm.org/) >= 3.5.0
 * [Python](http://python.org) >= 2.7
 * [CMake](http://cmake.org) >= 2.8.8
 * [libunwind](http://www.nongnu.org/libunwind/) >= 1.1
