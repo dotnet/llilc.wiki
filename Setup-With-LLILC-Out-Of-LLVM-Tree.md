@@ -21,7 +21,7 @@ Steps that are the same are:
 
 In what follows, let
 
-* $coreclr-repo-dir be the directory where the the corclr was cloned.
+* $coreclr-repo-dir be the directory where the the coreclr was cloned.
 * $coreclr-build-dir be $coreclr-repo-dir\bin\Product\$platform.$arch.$build> directory.
 * $llvm-repo-dir be the directory where LLVM was cloned.
 * $llvm-build-dir be the directory where LLVM was built.
