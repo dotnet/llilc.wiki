@@ -90,7 +90,22 @@ backend to generate the LLVM solution:
         > cmake -G "Visual Studio 12 2013 Win64" $llilc-repo-dir -DWITH_CORECLR=$coreclr-build-dir -DWITH_LLVM=$llvm-build-dir -DLLVM_TARGETS_TO_BUILD:STRING=X86 -DLLVM_ENABLE_DOXYGEN=ON
         ```
   * This will generate `LLILC.sln` inside the $llilc-build-dir directory.
+  * Currently there is a bug in the LLVM configuration that leaves some file paths in
+    Windows format with back slashes. If you get an error message when configuring, like
+       ```
+       Syntax error in cmake code at
 
+         share/llvm/cmake/LLVMExports.cmake:233
+ 
+       when parsing string
+
+          ...C:\Program Files (x86)\...
+
+      Invalid escape sequence \P
+      ```
+    you can work around it by editing the offending line by
+    changing the back slashes to forward slashes.
+ 
 * Build LLILC from the command line
   * Change directories to the LLVM build directory and set up environment variables for the Visual Studio toolchain:
 
