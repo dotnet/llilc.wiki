@@ -33,6 +33,20 @@ llilc_checkpass --help for more information.
 
 It is required that developer has to guarantee all LLVM IR changes are benign. It can be achieved with any diff tool.
 
+### Running individual tests:
+
+The process for running individual test cases on Windows in cmd is:
+* Copy the LLILCJit.dll in `llvm-build/bin/Debug` to the CoreCLR binary directory (`coreclr/bin/Product/<build>/`)
+* Run the `llilc/test/LLILCTestEnv.cmd` to set the needed env variables. If debug printing is desired, also run `set COMPlus_DumpLLVMIR=[summary, verbose]`.
+* Set the code page to 65001 (See #527 and #12).
+* Run the test binary via CoreRun.exe.
+
+### Using llilc as an ngen jit:
+
+crossgen.exe is the tool used to generate ngen images for CoreCLR. The generated native image has .ni.exe or .ni.dll suffix. crossgen requires mscorlib.ni.dll to be available – you have to generate mscorlib.ni.dll first.
+The following environment variable needs to be set (in addition to running llilc/test/LLILCTestEnv.cmd):
+`set COMPlus_AltJitNgen=*`.
+
 ## Use Cases
 ### Developer Use Case
 Step 1: Update CoreCLR to latest, and build CoreCLR
