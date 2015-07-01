@@ -1,13 +1,3 @@
-# Welcome to the Wiki for LLILC
+The LLILC project does not use GitHub Wikis, but includes [documentation](https://github.com/dotnet/llilc/tree/master/Documentation) in the repo. We use the repo to enable the [GitHub Flow](https://guides.github.com/introduction/flow/index.html) on documentation, which the wiki does not provide.
 
-We pronounce it 'lilac'.  LLILC is comprised of a JIT and AOT compiler for C#.  They work with the dotnet [CoreCLR](https://github.com/dotnet/coreclr) and will complement the current CoreCLR JIT by providing an alternate code generator built on the LLVM infrastructure.
-
-* [[Background]]
-* [[FAQ|LLILC-FAQ]]
-* [[Getting Started for Windows]]
-* [[Getting Started for Linux and OS X]]
-* [[Testing|Testing]]
-* [[Documentation]]
-* [[Contribution Guide|Contributing]]
-* [[Areas To Contribute]]
-
+The [welcome document](https://github.com/dotnet/llilc/blob/master/Documentation/Welcome.md) provides some useful links to get you started.
